@@ -1,4 +1,4 @@
-# AntiSavedHotbarAbuse 🛡️
+# AntiAbuse 🛡️
 
 [![Version](https://img.shields.io/badge/version-1.0.9-blue.svg)](https://github.com/freshLike/AntiAbuse/releases)
 [![Paper](https://img.shields.io/badge/Paper-1.21+-green.svg)](https://papermc.io)
